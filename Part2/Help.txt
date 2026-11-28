@@ -1,0 +1,7 @@
+Hello World from Tracy Ghosn
+
+Open PowerShell in the installation folder and run .\helloworld.exe.
+The app prints a greeting and exits.
+
+To remove the app, open Programs and Features in Windows and uninstall
+Hello World - Tracy Ghosn.

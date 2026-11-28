@@ -1,0 +1,28 @@
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" UpgradeCode="53B135AA-B5C9-4F61-852A-C5091BD7EEDB"
+           Name="Hello World - Tracy Ghosn" Version="1.0.0"
+           Manufacturer="Tracy Ghosn" Language="1033">
+    <Package InstallerVersion="200" Compressed="yes" InstallScope="perMachine" />
+    <Media Id="1" Cabinet="app.cab" EmbedCab="yes" />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="INSTALLFOLDER" Name="HelloWorldTracyGhosn">
+          <Component Id="App" Guid="*">
+            <File Id="AppExe" Source="Executable/helloworld.exe" KeyPath="yes" />
+          </Component>
+          <Component Id="Readme" Guid="*">
+            <File Id="ReadmeDoc" Source="README.md" KeyPath="yes" />
+          </Component>
+          <Component Id="Help" Guid="*">
+            <File Id="HelpDoc" Source="Help.txt" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="Main" Title="Hello World" Level="1">
+      <ComponentRef Id="App" />
+      <ComponentRef Id="Readme" />
+      <ComponentRef Id="Help" />
+    </Feature>
+  </Product>
+</Wix>

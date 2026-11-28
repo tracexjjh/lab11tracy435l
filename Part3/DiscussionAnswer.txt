@@ -1,0 +1,31 @@
+DEB Package Structure and Control Metadata
+
+What the DEB package contains
+
+A .deb file bundles the files an application needs with information about
+how the package should be installed and managed. In this lab, installing
+the package puts helloworld in /usr/local/bin/ and the README and user
+guide in /usr/share/doc/myapp/.
+
+Inside the .deb, data.tar.xz holds the files and their installation paths.
+The control file is stored in control.tar.xz, which can also hold items
+such as checksums or installation scripts. A small file named debian-binary
+records the DEB format version.
+
+What the control file tells the package manager
+
+When dpkg-deb builds the package, it reads DEBIAN/control. Tools such as
+apt and dpkg use the information in that file to identify the package,
+check whether it fits the system, and manage upgrades and removal.
+
+- Package gives the name used by the package manager, myapp.
+- Version gives the release number, 1.0, so the package manager can
+  compare it with an installed version.
+- Architecture is amd64, which matches the compiled Linux executable.
+- Section and Priority classify this package as base and optional.
+- Maintainer lists the package maintainer and their contact email.
+- Description briefly explains what the application does.
+
+A control file can also list other packages the application needs in
+the Depends field.
+

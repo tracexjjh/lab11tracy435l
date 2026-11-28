@@ -1,0 +1,7 @@
+Package: myapp
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Maintainer: Tracy Ghosn <tag06@mail.aub.edu>
+Description: A simple Hello World application

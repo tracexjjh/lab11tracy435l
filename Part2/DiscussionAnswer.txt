@@ -1,0 +1,28 @@
+Features, Components, and Directories in an MSI Package
+
+An MSI package is a Windows Installer database. Its tables tell Windows
+Installer which resources to install, how they are grouped, and where they
+belong. The MSI for this lab also contains the files it installs.
+
+Features
+A feature groups components into a part of the product that can be
+installed together. Larger installers can offer separate features, such
+as the main application and optional documentation. In this lab, the
+single Hello World feature includes the App, Readme, and Help components.
+
+Components
+A component is the unit Windows Installer tracks, installs, and removes
+together. It can contain a file or related resources such as registry
+entries or shortcuts. In this package, App contains helloworld.exe, Readme
+contains README.md, and Help contains Help.txt. Each file is the key path
+that Windows Installer can check to see whether its component is present.
+
+Directories
+Directories define the folder hierarchy and where each component is
+installed. In this package, INSTALLFOLDER is named HelloWorldTracyGhosn
+and sits under ProgramFilesFolder. On a typical 64-bit Windows system,
+the default installation folder for this 32-bit MSI is shown below.
+
+    C:\Program Files (x86)\HelloWorldTracyGhosn
+
+

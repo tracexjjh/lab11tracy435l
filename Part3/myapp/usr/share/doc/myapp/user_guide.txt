@@ -1,0 +1,17 @@
+Hello World User Guide
+
+On an amd64 Debian or Ubuntu system, open a terminal in the directory
+containing the package and run the command below.
+
+    sudo apt install ./myapp.deb
+
+Confirm the package is installed and run the application with these commands.
+
+    dpkg -l myapp
+    helloworld
+
+Expected output
+
+    Hello, World from Tracy_Ghosn!
+
+To uninstall the package, run sudo apt remove myapp.
